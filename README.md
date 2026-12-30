@@ -16,8 +16,8 @@ I'm a Google certified, Bsc Computing student in my penultimate year of universi
 ## 📂 Projects
 
  📊 **[UK Retail Trading Monitor.](https://github.com/stefanchardakov/uk-retail-trading-monitor)** real growth against price growth by retail sector, from ONS data (Python)
- -📍 **[Where Should the Next Store Go?](https://github.com/stefanchardakov/store-location-screening)** screening Greater Manchester for a value retailer (SQL, Python, Excel)
-- 🛒 **[Did the Promotion Work?](https://github.com/stefanchardakov/promotion-analysis-sql)** measuring grocery promotions against a baseline (SQL, Python)
+ 📍 **[Where Should the Next Store Go?](https://github.com/stefanchardakov/store-location-screening)** screening Greater Manchester for a value retailer (SQL, Python, Excel)
+ 🛒 **[Did the Promotion Work?](https://github.com/stefanchardakov/promotion-analysis-sql)** measuring grocery promotions against a baseline (SQL, Python)
 
 ---
 
