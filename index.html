@@ -78,7 +78,7 @@
   .tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.3rem 0.75rem; border: 1px solid var(--border); border-radius: 1px; color: var(--ink-soft); background: transparent; }
 
   /* PROJECTS */
-  .projects-grid { display: grid; grid-template-columns: minmax(0, 640px); gap: 1.5rem; }
+  .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
   .project-card { border: 1px solid var(--border); background: var(--paper); padding: 2rem; display: flex; flex-direction: column; gap: 1rem; transition: border-color 0.2s, transform 0.2s; border-radius: 1px; position: relative; overflow: hidden; }
   .project-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
   .project-card:hover::before { transform: scaleX(1); }
@@ -254,6 +254,21 @@
         <span class="project-tag">pytest</span>
         </div>
       <a class="project-link" href="https://github.com/stefanchardakov/uk-retail-trading-monitor" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-num">02</div>
+      <h3 class="project-title">Where Should the Next Store Go?</h3>
+      <p class="project-desc">
+        Screened 1,702 Greater Manchester neighbourhoods for a value health and beauty store using population, income deprivation and nearby grocery stores, with sensitivity tests and an Excel scorecard. Longsight ranked first. Competitors are not yet included.
+      </p>
+      <div class="project-tech">
+        <span class="project-tag">SQL</span>
+        <span class="project-tag">Python</span>
+        <span class="project-tag">Excel</span>
+        <span class="project-tag">Open data</span>
+      </div>
+      <a class="project-link" href="https://github.com/stefanchardakov/store-location-screening" target="_blank" rel="noopener">View on GitHub</a>
     </div>
 
   </div>
