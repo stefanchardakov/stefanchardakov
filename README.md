@@ -15,12 +15,7 @@ I'm a Google certified, Bsc Computing student in my penultimate year of universi
 
 ## 📂 Projects
 
-
-- 🏗️ **[Relational Database Design](https://github.com/stefanchardakov/Relational-Database-Design.)**
-- 🔗 **[SQL Database Implementation & Advanced Querying](https://github.com/stefanchardakov/SQL-Database-Implementation-Querying)**
-- 📈 **[Sales & Profit Performance Analysis (Excel)](https://github.com/stefanchardakov/Sales-Profit-Analyses)**
----
-
+- 📊 **[UK Retail Trading Monitor](https://github.com/stefanchardakov/uk-retail-trading-monitor)**: real growth against price growth by retail sector, from ONS data (Python)
 
 ---
 

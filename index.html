@@ -78,7 +78,7 @@
   .tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.3rem 0.75rem; border: 1px solid var(--border); border-radius: 1px; color: var(--ink-soft); background: transparent; }
 
   /* PROJECTS */
-  .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .projects-grid { display: grid; grid-template-columns: minmax(0, 640px); gap: 1.5rem; }
   .project-card { border: 1px solid var(--border); background: var(--paper); padding: 2rem; display: flex; flex-direction: column; gap: 1rem; transition: border-color 0.2s, transform 0.2s; border-radius: 1px; position: relative; overflow: hidden; }
   .project-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
   .project-card:hover::before { transform: scaleX(1); }
@@ -241,52 +241,19 @@
   </div>
   <div class="projects-grid">
 
-    <!-- Project 1: Live GitHub link -->
     <div class="project-card fade-up">
       <div class="project-num">01</div>
-      <h3 class="project-title">Relational Database Design</h3>
+      <h3 class="project-title">UK Retail Trading Monitor</h3>
       <p class="project-desc">
-        Designed a fully normalised relational database for a public library, progressing from UNF to 3NF and delivering both a Logical ERD and an implementation-ready physical schema. The model supports multi-item loan transactions, staff-processed borrowing, inter-library loans, and fine tracking — reducing ambiguity in manual loan workflows and enabling scalable web-based implementation.
+        A tested Python pipeline on ONS data that separates sales growth from price growth by retail sector. In the three months to November 2026, food store sales rose 2.7% in cash but 0.3% in volume.
       </p>
       <div class="project-tech">
-        <span class="project-tag">Database Design</span>
-        <span class="project-tag">ER Modelling</span>
-        <span class="project-tag">SQL</span>
-        <span class="project-tag">Data Normalisation</span>
-      </div>
-      <a class="project-link" href="https://github.com/stefanchardakov/Relational-Database-Design." target="_blank" rel="noopener">View on GitHub</a>
-    </div>
-
-    <!-- Project 2: Placeholder -->
-    <div class="project-card placeholder fade-up">
-      <div class="project-num">02</div>
-      <h3 class="project-title">Library Event Booking Database Analysis</h3>
-      <p class="project-desc">
-        Built a relational SQL database for a library event management system with 8 normalised tables supporting member registration, event scheduling, payments, and feedback tracking. Developed multi-table analytical queries using joins and aggregations to generate insights on event demand, bookings, and revenue performance.
-      </p>
-      <div class="project-tech">
-        <span class="project-tag">SQL</span>
-        <span class="project-tag">Relational Database Design</span>
-        <span class="project-tag">MySql</span>
-        <span class="project-tag">Data Analysis</span>
-      </div>
-            <a class="project-link" href="https://github.com/stefanchardakov/SQL-Database-Implementation-Querying" target="_blank" rel="noopener">View on GitHub</a>
-    </div>
-
-    <!-- Project 3: Placeholder -->
-    <div class="project-card placeholder fade-up">
-      <div class="project-num">03</div>
-      <h3 class="project-title">Sales & Profit Performance Analysis — Excel Project</h3>
-      <p class="project-desc">
-        Built an end-to-end Excel analytics dashboard transforming raw sales data into actionable business insights using formulas, PivotTables, and PivotCharts. Designed a multi-sheet workbook structure to analyse sales performance, profitability, and regional trends across products, districts, and salespeople.
-      </p>
-      <div class="project-tech">
-        <span class="project-tag">Microsoft Excel</span>
-        <span class="project-tag">PivotTable</span>
-        <span class="project-tag">PivotCharts</span>
-        <span class="project-tag">COUNTIF / SUM Formulas</span>
-      </div>
-     <a class="project-link" href="https://github.com/stefanchardakov/Sales-Profit-Analyses" target="_blank" rel="noopener">View on GitHub</a>
+        <span class="project-tag">Python</span>
+        <span class="project-tag">pandas</span>
+        <span class="project-tag">ONS data</span>
+        <span class="project-tag">pytest</span>
+        </div>
+      <a class="project-link" href="https://github.com/stefanchardakov/uk-retail-trading-monitor" target="_blank" rel="noopener">View on GitHub</a>
     </div>
 
   </div>
